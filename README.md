@@ -6,4 +6,4 @@
 
 保留年份切換、課程／志工／活動分類、關鍵字搜尋、月份導覽、備註視窗及已結束項目收合。
 
-`integrations/Code.gs` 是原有 Apps Script 程式備份；搬移網站不需要重新部署此程式。原 Sites 暫時保留。
+Google Apps Script 保留在原服務中，搬移網站不需要重新部署。原 Sites 暫時保留。
